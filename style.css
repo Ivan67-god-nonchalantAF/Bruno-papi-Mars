@@ -1,0 +1,38 @@
+body {
+  margin:0;
+  padding:0;
+}
+nav {
+  background-color:firebrick;
+  height:50px;
+  display:flex;
+  justify-content: space-between;
+  /*ckground-image: url("https://i.pinimg.com/736x/f4/93/a1/f493a1e7ef3fe3220814adda05960794.jpg;);*/
+}
+nav>a {
+  color:gold;
+  text-decoration:none;
+  margin: auto;
+}
+/* unvisited link */
+a:link {
+  color: gold;
+}
+
+/* visited link */
+a:visited {
+  color: GoldenRod;
+}
+
+/* mouse over link */
+a:hover {
+  color:DarkRed;
+}
+
+/* selected link */
+a:active {
+  color: gold;
+}
+.galeria{
+  width:300px;
+}
